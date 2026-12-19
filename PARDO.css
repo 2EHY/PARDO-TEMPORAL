@@ -205,5 +205,5 @@ html,body{background:#000000}
 
 /* Presentación en fondo negro, como en la referencia del video */
 .intro-statement{position:relative;z-index:1;padding:clamp(58px,8vw,112px) clamp(28px,12vw,190px);background:#050505;color:#f4f5f3}
-.intro-statement p{max-width:1000px;margin:0 auto;font-family:var(--sans,Manrope,Arial,sans-serif);font-size:clamp(19px,2.2vw,32px);font-weight:600;line-height:1.45;letter-spacing:-.035em;text-transform:uppercase;text-align:left}
-@media(max-width:600px){.intro-statement{padding:48px 24px}.intro-statement p{font-size:18px}}
+.intro-statement p{max-width:620px;margin:0;font-family:var(--sans,Manrope,Arial,sans-serif);font-size:clamp(15px,1.25vw,19px);font-weight:600;line-height:1.55;letter-spacing:-.015em;text-transform:uppercase;text-align:left}
+@media(max-width:600px){.intro-statement{padding:48px 24px}.intro-statement p{font-size:15px}}
