@@ -203,6 +203,8 @@
   window.addEventListener('pointermove', onPointerMove, { passive: true });
   document.addEventListener('visibilitychange', wake);
   reduceMotion.addEventListener('change', () => { if (reduceMotion.matches && frameId) cancelAnimationFrame(frameId); else wake(); });
+  const heroImage = hero.querySelector('img');
+  if (heroImage && !heroImage.complete) heroImage.addEventListener('load', resize, { once: true });
   resize();
 })();
 
